@@ -1,15 +1,15 @@
 # E-Commerce Funnel & Revenue Analytics
 
-End-to-end analysis of a synthetically generated (AI-simulated) e-commerce event log using **Python** (`pandas`, `numpy`) for data cleaning and **PostgreSQL** for funnel modeling, revenue/customer metrics, traffic-source conversion analysis, and event-instrumentation checks.
+End-to-end analysis of a synthetically generated e-commerce event log using **Python** (`pandas`, `numpy`) for data cleaning and **PostgreSQL** for funnel modeling, revenue/customer metrics, traffic-source conversion analysis, and event-instrumentation checks.
 
-> **Data & Tooling Note:** The dataset is synthetically generated to mimic realistic e-commerce event logs. AI assisted in drafting and refining parts of the narrative findings and documentation, with all figures verified against the underlying data and SQL outputs.
+> **AI Usage & Data Disclosure:** I used AI to generate the synthetic dataset to mimic realistic e-commerce event logs, as well as to ASSIST in exploring insights, structuring recommendations, and drafting documentation. All SQL queries, data cleaning steps, and reported figures were executed and verified directly against the underlying dataset.
 
 ## Repository Contents
 
 * `Clean_commerce_data_final.ipynb` — Python data cleaning, type/timestamp standardization, and category normalization (`15,093` raw rows cleaned down to `11,284` records). *(Note: update the local file path if running outside the original machine.)*
 * `Ecommerce.Analytics.sql` — PostgreSQL queries for dataset summary statistics, multi-stage session funnel conversion, traffic-source performance, and event-ordering audits.
 * `Key Findings and Recommendations (1).docx` — Executive summary of headline metrics, funnel bottlenecks, channel disparities, and actionable recommendations.
-* `ecommerce_funnel_messy.csv` — Raw simulated event dataset.
+* `ecommerce_funnel_messy.csv` — Raw AI-generated event dataset.
 * `cleaned_ecommerce_data_v6.csv` — Cleaned dataset used for SQL analysis.
 
 ## Headline Metrics
@@ -33,4 +33,6 @@ End-to-end analysis of a synthetically generated (AI-simulated) e-commerce event
 * **Boost Product-to-Cart Conversion:** Improve product-page clarity and visual/value cues where `66.5%` of `product_view` sessions drop off before `add_to_cart`.
 * **Double Down on High-Intent Channels & Fix Social Gaps:** Lean into `email` (`30.28%` conversion) and `direct`/`google_organic` while aligning landing pages for organic social (`facebook_organic`, `instagram`, `tiktok`) where traffic is high but conversion is `4.68%–5.73%`.
 * **Fix Event Tracking Quirks:** Audit `session_start`, `begin_checkout`, and `add_shipping_info` triggers so checkout/session counts don't fire out of sequence or exceed upstream stages.
-```[cite: 2, 3, 4, 5, 6]
+```[cite: 1, 2, 3, 4, 5]
+
+You can copy and paste this straight into GitHub's **Add a README** editor once your 5 files are pushed. Let me know if you want to adjust how the AI disclosure is phrased!
