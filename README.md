@@ -2,7 +2,11 @@
 
 End-to-end analysis of a synthetically generated e-commerce event log using **Python** (`pandas`, `numpy`) for data cleaning and **PostgreSQL** for funnel modeling, revenue/customer metrics, traffic-source conversion analysis, and event-instrumentation checks.
 
+
 > **AI Usage & Data Disclosure:** I used AI to generate the synthetic dataset to mimic realistic e-commerce event logs, as well as to ASSIST in exploring insights, structuring recommendations, and drafting documentation. All SQL queries, data cleaning steps, and reported figures were executed and verified directly against the underlying dataset.
+
+
+
 
 ## Repository Contents
 
@@ -35,4 +39,3 @@ End-to-end analysis of a synthetically generated e-commerce event log using **Py
 * **Fix Event Tracking Quirks:** Audit `session_start`, `begin_checkout`, and `add_shipping_info` triggers so checkout/session counts don't fire out of sequence or exceed upstream stages.
 ```[cite: 1, 2, 3, 4, 5]
 
-You can copy and paste this straight into GitHub's **Add a README** editor once your 5 files are pushed. Let me know if you want to adjust how the AI disclosure is phrased!
